@@ -1,0 +1,140 @@
+/* Modern Styling for AI Software Engineering Mentor */
+
+/* Google Fonts Import */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=JetBrains+Mono:wght@400;700&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+code, pre {
+    font-family: 'JetBrains Mono', monospace !important;
+}
+
+/* Custom Metric Cards */
+.metric-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.metric-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 1.25rem;
+    flex: 1 1 200px;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.metric-card:hover {
+    transform: translateY(-5px);
+    border-color: #319795;
+    box-shadow: 0 10px 20px rgba(49, 151, 149, 0.15);
+}
+
+.metric-label {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #A0AEC0;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.metric-value {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+
+.metric-desc {
+    font-size: 0.75rem;
+    color: #718096;
+    margin-top: 0.25rem;
+}
+
+/* Score Circle Badge */
+.score-circle-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 2rem 0;
+}
+
+.score-circle {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #1A202C 40%, #2D3748 100%);
+    border: 6px solid #319795;
+    box-shadow: 0 0 25px rgba(49, 151, 149, 0.4);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.5s ease;
+}
+
+.score-circle:hover {
+    transform: scale(1.05);
+}
+
+.score-number {
+    font-size: 3rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #319795 0%, #4FD1C5 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    line-height: 1;
+}
+
+.score-total {
+    font-size: 1rem;
+    color: #A0AEC0;
+    font-weight: 600;
+    margin-top: -2px;
+}
+
+/* Custom Warning Tags */
+.issue-tag {
+    display: inline-block;
+    padding: 0.2rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-right: 0.5rem;
+}
+
+.tag-critical {
+    background-color: rgba(229, 62, 62, 0.2);
+    color: #FEB2B2;
+    border: 1px solid #E53E3E;
+}
+
+.tag-warning {
+    background-color: rgba(221, 107, 32, 0.2);
+    color: #FBD38D;
+    border: 1px solid #DD6B20;
+}
+
+.tag-info {
+    background-color: rgba(49, 130, 206, 0.2);
+    color: #90CDF4;
+    border: 1px solid #3182CE;
+}
+
+/* Tab styling wrapper */
+.tab-content {
+    background: rgba(26, 32, 44, 0.5);
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-top: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}

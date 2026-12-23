@@ -38,9 +38,9 @@ An AI-powered mentoring platform that parses codebase files, performs cyclomatic
 ## Key Features
 
 1. **Multi-Format Upload Service**: Upload ZIP files, single source files, or public GitHub links directly.
-2. **Abstract Syntax Tree (AST) Parsing**: Extract metadata about functions, classes, import libraries, and lines of comments without loading entire files into LLM token counts.
+2. **Abstract Syntax Tree (AST) Parsing**: Extract metadata about functions,classes,import libraries and lines of comments without loading entire files into LLM token counts.
 3. **Cyclomatic Complexity Rating**: Calculate code branch density using `radon` (with custom AST visitor fallback).
-4. **Programmatic Lints & Bad Smells**: Detect unused modules, bare exception blocks, hardcoded passwords, active breakpoints, and mutable arguments using `ruff` and fallback regex scanning.
+4. **Programmatic Lints & Bad Smells**: Detect unused modules,bare exception blocks,hardcoded passwords,active breakpoints and mutable arguments using `ruff` and fallback regex scanning.
 5. **Weighted Rating Scorecard**: Grades software out of 100 points based on Readability (15), Maintainability (15), Testing (15), Architecture (15), Security (15), Performance (10), Documentation (10), and Error Handling (5).
 6. **Time/Space Complexity Estimations**: Spot nested loops and estimate algorithm speed in Big-O notations ($O(1)$, $O(n \log n)$, $O(n^2)$).
 7. **Refactoring Suggestions**: Recommends SOLID patterns (Strategy, Factory, Singleton) and generates copy-pasteable unit test files.

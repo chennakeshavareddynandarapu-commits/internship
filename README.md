@@ -1,6 +1,6 @@
 # AI Software Engineering Mentor
 
-An AI-powered mentoring platform that parses codebase files, performs cyclomatic complexity analysis, evaluates style and security warnings using static code analyzers, grades the codebase against a senior developer rubric, and provides structural, educational feedback using local LLMs (Ollama) or cloud models (Gemini API).
+An AI-powered mentoring platform that parses codebase files,performs cyclomatic complexity analysis,evaluates style and security warnings using static code analyzers,grades the codebase against a senior developer rubric and provides structural,educational feedback using local LLMs (Ollama) or cloud models (Gemini API).
 
 ---
 
